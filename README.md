@@ -1,16 +1,56 @@
-## Hi there 👋
 
-<!--
-**mukherjeeanish97-cyber/mukherjeeanish97-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anish Mukherjee! 👋
 
-Here are some ideas to get you started:
+### B.Tech CSE (Cybersecurity) Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student at K.R. Mangalam University, interested in Cybersecurity, Ethical Hacking, and Software Development.
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE (Cybersecurity)
+- 🔐 Interested in Cybersecurity and Ethical Hacking
+- 💻 Learning Python, C, HTML, CSS and JavaScript
+- 🐧 Exploring Linux and Kali Linux
+- 🚀 Practising cybersecurity through TryHackMe
+- 🎯 Focused on developing practical technical skills
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- C
+- JavaScript
+
+**Web Technologies**
+- HTML
+- CSS
+
+**Cybersecurity Tools**
+- Nmap
+- Burp Suite
+- Metasploit
+- Wireshark
+- TCPDump
+- Aircrack-ng
+
+**Platforms & Environment**
+- Kali Linux
+- Linux
+- Windows
+- Git & GitHub
+- TryHackMe
+
+## 📚 Currently Learning
+
+- Network Security
+- Ethical Hacking
+- Web Application Security
+- Linux Administration
+- Python Programming
+
+## 🌐 Connect With Me
+
+- GitHub: https://github.com/mukherjeeanish97-cyber
+- LinkedIn: https://www.linkedin.com/in/anish-mukherjee-7bba6742b/
+- Email: mukherjeeanish97@gmail.com
+
