@@ -1,56 +1,41 @@
 
-# Hi, I'm Anish Mukherjee! 👋
+# Hi, I am Anish Mukherjee! 👋
 
-### B.Tech CSE (Cybersecurity) Student
+## About Me
 
-I'm a Computer Science student at K.R. Mangalam University, interested in Cybersecurity, Ethical Hacking, and Software Development.
+- B.Tech CSE (Cybersecurity) Student at K.R. Mangalam University, Gurugram.
+- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python.
+- Interested in: Cybersecurity, Ethical Hacking, and Network Security.
+- Exploring practical cybersecurity tools and technologies.
 
-## 👨‍💻 About Me
+## Technical Skills
 
-- 🎓 B.Tech CSE (Cybersecurity)
-- 🔐 Interested in Cybersecurity and Ethical Hacking
-- 💻 Learning Python, C, HTML, CSS and JavaScript
-- 🐧 Exploring Linux and Kali Linux
-- 🚀 Practising cybersecurity through TryHackMe
-- 🎯 Focused on developing practical technical skills
+| Category | Technologies |
+|------------|---------------------------------------------|
+| Languages | Python (Beginner), C, JavaScript |
+| Web Technologies | HTML, CSS |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Nmap, Burp Suite |
+| Cybersecurity | Metasploit, Wireshark, TCPDump, Aircrack-ng |
+| Concepts | Linux, Networking, File Systems, REST APIs, Markdown |
 
-## 🛠️ Technical Skills
+## Featured Projects
 
-**Programming Languages**
-- Python
-- C
-- JavaScript
+### CSE103 Lab — LAB 3
 
-**Web Technologies**
-- HTML
-- CSS
+[View CSE103 Lab Repository](https://github.com/mukherjeeanish97-cyber/cse103-lab-LAB3)
 
-**Cybersecurity Tools**
-- Nmap
-- Burp Suite
-- Metasploit
-- Wireshark
-- TCPDump
-- Aircrack-ng
+Git workflows, API interaction, Linux commands, and Markdown documentation.
 
-**Platforms & Environment**
-- Kali Linux
-- Linux
-- Windows
-- Git & GitHub
-- TryHackMe
+## Currently Working On
 
-## 📚 Currently Learning
+- Semester 1 lab projects.
+- Python programming and problem-solving.
+- Linux shell scripting.
+- Cybersecurity practical exercises.
+- Building my technical portfolio.
 
-- Network Security
-- Ethical Hacking
-- Web Application Security
-- Linux Administration
-- Python Programming
-
-## 🌐 Connect With Me
+## Connect With Me
 
 - GitHub: https://github.com/mukherjeeanish97-cyber
 - LinkedIn: https://www.linkedin.com/in/anish-mukherjee-7bba6742b/
 - Email: mukherjeeanish97@gmail.com
-
